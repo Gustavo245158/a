@@ -1,0 +1,7 @@
+C:\Fundamentos\Semana02\Problema 03\bin\Debug\Problema 03.exe.config
+C:\Fundamentos\Semana02\Problema 03\bin\Debug\Problema 03.exe
+C:\Fundamentos\Semana02\Problema 03\bin\Debug\Problema 03.pdb
+C:\Fundamentos\Semana02\Problema 03\obj\Debug\Problema 03.csproj.AssemblyReference.cache
+C:\Fundamentos\Semana02\Problema 03\obj\Debug\Problema 03.csproj.CoreCompileInputs.cache
+C:\Fundamentos\Semana02\Problema 03\obj\Debug\Problema 03.exe
+C:\Fundamentos\Semana02\Problema 03\obj\Debug\Problema 03.pdb

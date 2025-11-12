@@ -1,0 +1,185 @@
+C#
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Problema_1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Seleccione un cargo");
+            Console.WriteLine("1. Gerente");
+            Console.WriteLine("2. Asistente");
+            Console.WriteLine("3. Administrador");
+            Console.WriteLine("4. Supervisor");
+            Console.WriteLine("5. Operario");
+
+            int opcion = int.Parse(Console.ReadLine());
+
+            switch (opcion)
+            {
+                case 1:
+                    Console.WriteLine("Su sueldo es 7500");
+            break;
+                case 2:
+                    Console.WriteLine("Su sueldo es 6000");
+                    break;
+                case 3:
+                    Console.WriteLine("Su sueldo es 4200");
+                    break;
+                case 4:
+                    Console.WriteLine("Su sueldo es 3000");
+                    break;
+                case 5:
+                    Console.WriteLine("Su sueldo es 2500");
+                    break;
+            }
+
+
+        }
+    }
+}
+
+--------------------------------------------------------------------------------------------------------------------------
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Problema02
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Ingrese la cantidad de números: ");
+            int cantidad = int.Parse(Console.ReadLine());
+
+            for (int i = 1; i<= cantidad; i++)
+            {
+                Console.WriteLine(i);
+
+            }
+    
+
+
+
+
+        }
+    }
+}
+
+---------------------------------------------------------------------------------------------------------------------------
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ejercicio3
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Ingrese el valor de n: ");
+            int n = int.Parse(Console.ReadLine());
+            int suma = 0;
+            int i = 1;
+            while (i <= n)
+            {
+                suma = suma + i;
+                i++;
+            }
+            Console.WriteLine("La suma es: "+suma);
+
+        }
+    }
+}
+
+--------------------------------------------------------------------------------------------------------------------------
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ejercicio3
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Ingrese el valor de n: ");
+            int n = int.Parse(Console.ReadLine());
+            int suma = 0;
+            int i = 1;
+
+           do
+            {
+                suma = suma + i;
+                i++;
+            } while (i <=n);
+            Console.WriteLine("La suma es: "+suma);
+
+        }
+    }
+}
+
+
+
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+PYTHON
+
+print("Seleccione un cargo")
+print("1. Gerente")
+print("2. Asistente")
+print("3. Administrador")
+print("4. Supervisor")
+print("5. Operario")
+
+opcion = int(input("Seleccione una opción: "))
+
+match opcion:
+    case 1:
+        print("Su sueldo es 7500")
+    case 2:
+        print("Su sueldo es 6000")
+    case 3:
+        print("Su sueldo es 4200")
+    case 4:
+        print("Su sueldo es 3000")
+    case 5:
+        print("Su sueldo es 2500")
+
+
+---------------------------------------------------------------------------------------------------------------------------
+cantidad = int(input("Ingrese la cantidad de números: "))
+
+for i in range(1,cantidad,2):
+    print(i)
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+n = int(input("Ingrese el valor de n: "))
+
+suma = 0
+i = 1
+while i <= n:
+    suma = suma + i
+    i += 1
+print("La suma es: ",suma)
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+
+

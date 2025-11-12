@@ -1,0 +1,8 @@
+C:\Fundamentos\Semana02\Caso_ABB\bin\Debug\Caso_ABB.exe.config
+C:\Fundamentos\Semana02\Caso_ABB\bin\Debug\Caso_ABB.exe
+C:\Fundamentos\Semana02\Caso_ABB\bin\Debug\Caso_ABB.pdb
+C:\Fundamentos\Semana02\Caso_ABB\obj\Debug\Caso_ABB.csproj.AssemblyReference.cache
+C:\Fundamentos\Semana02\Caso_ABB\obj\Debug\Caso_ABB.csproj.CoreCompileInputs.cache
+C:\Fundamentos\Semana02\Caso_ABB\obj\Debug\Caso_ABB.exe
+C:\Fundamentos\Semana02\Caso_ABB\obj\Debug\Caso_ABB.pdb
+C:\Fundamentos\Semana02\Caso_ABB\obj\Debug\Caso_ABB.exe.config

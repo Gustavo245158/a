@@ -1,0 +1,8 @@
+C:\Fundamentos\Semana03\Practica_Campo03\Problema03\bin\Debug\Problema03.exe.config
+C:\Fundamentos\Semana03\Practica_Campo03\Problema03\bin\Debug\Problema03.exe
+C:\Fundamentos\Semana03\Practica_Campo03\Problema03\bin\Debug\Problema03.pdb
+C:\Fundamentos\Semana03\Practica_Campo03\Problema03\obj\Debug\Problema03.csproj.AssemblyReference.cache
+C:\Fundamentos\Semana03\Practica_Campo03\Problema03\obj\Debug\Problema03.csproj.CoreCompileInputs.cache
+C:\Fundamentos\Semana03\Practica_Campo03\Problema03\obj\Debug\Problema03.exe
+C:\Fundamentos\Semana03\Practica_Campo03\Problema03\obj\Debug\Problema03.pdb
+C:\Fundamentos\Semana03\Practica_Campo03\Problema03\obj\Debug\Problema03.exe.config

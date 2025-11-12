@@ -1,0 +1,8 @@
+C:\Fundamentos\Semana04\ejercicio03\obj\Debug\ejercicio03.csproj.AssemblyReference.cache
+C:\Fundamentos\Semana04\ejercicio03\obj\Debug\ejercicio03.csproj.CoreCompileInputs.cache
+C:\Fundamentos\Semana04\ejercicio03\bin\Debug\ejercicio03.exe.config
+C:\Fundamentos\Semana04\ejercicio03\bin\Debug\ejercicio03.exe
+C:\Fundamentos\Semana04\ejercicio03\bin\Debug\ejercicio03.pdb
+C:\Fundamentos\Semana04\ejercicio03\obj\Debug\ejercicio03.exe
+C:\Fundamentos\Semana04\ejercicio03\obj\Debug\ejercicio03.pdb
+C:\Fundamentos\Semana04\ejercicio03\obj\Debug\ejercicio03.exe.config
